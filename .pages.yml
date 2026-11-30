@@ -1,0 +1,96 @@
+media:
+  - name: images
+    label: Website images
+    icon: Image01
+    input: images
+    output: /images
+    categories: [image]
+  - name: documents
+    label: Press documents
+    icon: File01
+    input: press
+    output: /press
+    categories: [document]
+
+content:
+  - name: releases
+    label: Music releases
+    type: file
+    path: content/releases.json
+    list: true
+    fields:
+      - name: id
+        label: Release ID (do not change after publishing)
+        type: string
+        required: true
+        pattern: '^[a-z0-9-]+$'
+      - name: title
+        label: Release title
+        type: string
+        required: true
+      - name: year
+        label: Release year
+        type: string
+        required: true
+      - name: releaseType
+        label: Release type
+        type: select
+        options:
+          values: [Single, EP, Album, Collaborative EP, Mixtape]
+      - name: artistLine
+        label: Artist credit
+        type: string
+      - name: description
+        label: Release description
+        type: text
+      - name: artwork
+        label: Cover artwork
+        type: image
+        options:
+          media: images
+      - name: featured
+        label: Feature as latest release
+        type: boolean
+      - name: visible
+        label: Show on website
+        type: boolean
+      - name: spotify
+        label: Spotify URL
+        type: string
+      - name: apple
+        label: Apple Music URL
+        type: string
+      - name: audiomack
+        label: Audiomack URL
+        type: string
+      - name: youtube
+        label: YouTube URL
+        type: string
+
+  - name: artist-profile
+    label: Artist biography
+    type: file
+    path: content/profile.json
+    fields:
+      - name: name
+        type: string
+      - name: stageName
+        label: Stage name
+        type: string
+      - name: shortBio
+        label: Short biography
+        type: text
+      - name: biography
+        label: Full biography
+        type: rich-text
+      - name: quote
+        label: Artist quote
+        type: string
+      - name: portrait
+        label: Artist portrait
+        type: image
+        options:
+          media: images
+      - name: epk
+        label: Press kit PDF path
+        type: file
