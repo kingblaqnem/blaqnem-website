@@ -90,7 +90,45 @@ content:
         label: Artist portrait
         type: image
         options:
-          media: images
+        media: images
       - name: epk
         label: Press kit PDF path
         type: file
+        options:
+          media: documents
+          extensions: [pdf]
+      - name: location
+        label: Artist location
+        type: string
+
+      - name: genres
+        label: Music genres
+        type: string
+
+      - name: bookingEmail
+        label: Booking and management email
+        type: string
+
+      - name: whatsapp
+        label: WhatsApp contact number
+        type: string
+
+      - name: instagram
+        label: Instagram URL
+        type: string
+
+      - name: tiktok
+        label: TikTok URL
+        type: string
+
+      - name: youtubeArtist
+        label: YouTube channel URL
+        type: string
+
+      - name: spotifyArtist
+        label: Spotify artist URL
+        type: string
+
+      - name: appleMusicArtist
+        label: Apple Music artist URL
+        type: string
