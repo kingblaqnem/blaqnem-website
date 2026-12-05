@@ -1509,3 +1509,40 @@ body{
         padding: 0 18px;
     }
 }
+
+/* CMS contact links — append to the end of style.css */
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 38px auto 0;
+}
+.contact-details[hidden] { display: none; }
+.contact-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 14px 22px;
+  border: 1px solid rgba(200,169,106,.35);
+  border-radius: 14px;
+  color: var(--white);
+  background: #111;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .3s ease;
+}
+.contact-action i { color: var(--gold); font-size: 22px; }
+.contact-action:hover {
+  transform: translateY(-5px);
+  color: #000;
+  background: var(--gold);
+  box-shadow: 0 0 24px rgba(200,169,106,.2);
+}
+.contact-action:hover i { color: #000; }
+@media (max-width: 600px) {
+  .contact-details { flex-direction: column; align-items: stretch; }
+  .contact-action { width: 100%; }
+}
