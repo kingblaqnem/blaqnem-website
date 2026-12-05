@@ -90,10 +90,13 @@ content:
         label: Artist portrait
         type: image
         options:
-          media: images
-         - name: epk
+        media: images
+        - name: epk
         label: Press kit PDF path
         type: file
+        options:
+        media: documents
+        extensions: [pdf]
       - name: location
         label: Artist location
         type: string
