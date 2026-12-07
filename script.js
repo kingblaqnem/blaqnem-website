@@ -103,6 +103,7 @@ function renderContact(profile) {
 
   if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
 blocks.push(`<a class="contact-action" href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email for bookings</a>`);
+  }
   if (phone) {
     blocks.push(`<a class="contact-action" href="https://wa.me/${phone}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>Chat on WhatsApp</span></a>`);
   }
